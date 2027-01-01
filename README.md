@@ -131,8 +131,8 @@ Open a conversation about a role, a project or a collaboration.
 
 <!-- Replace YOUR_EMAIL and YOUR_NUMBER (country code + number, digits only) -->
 <a href="https://github.com/somusundaram-dev"><b>GitHub</b></a> &nbsp;·&nbsp;
-<a href="mailto:YOUR_EMAIL"><b>Email</b></a> &nbsp;·&nbsp;
-<a href="https://wa.me/YOUR_NUMBER"><b>WhatsApp</b></a>
+<a href="mailto:somusuraj72@gmail.com"><b>Email</b></a> &nbsp;·&nbsp;
+<a href="https://wa.me/7200602961"><b>WhatsApp</b></a>
 
 <br /><br />
 

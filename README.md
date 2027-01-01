@@ -1,14 +1,12 @@
 
 <div align="center">
 
-# 👋 Hi, I'm S. Somusundaram
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:312E81,100:06B6D4&height=200&section=header&text=S.%20Somusundaram&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER&descSize=16&descAlignY=58&animation=fadeIn" width="100%"/>
 
-### 💻 Full Stack Developer
+### Building Digital Experiences. Solving Real Problems.
 
-Building modern, responsive and user-friendly digital experiences.
-
-![GitHub followers](https://img.shields.io/github/followers/somusundaram-dev?style=for-the-badge&logo=github&color=181717)
-![Profile Views](https://komarev.com/ghpvc/?username=somusundaram-dev&style=for-the-badge&color=blue)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/somusundaram-dev)
+[![Repositories](https://img.shields.io/badge/Repositories-Explore-6366F1?style=for-the-badge&logo=github)](https://github.com/somusundaram-dev?tab=repositories)
 
 </div>
 
@@ -16,49 +14,179 @@ Building modern, responsive and user-friendly digital experiences.
 
 ## 👨‍💻 About Me
 
-Hello! I'm **S. Somusundaram**, a Full Stack Developer passionate about technology and web development.
+I'm **S. Somusundaram**, a Full Stack Developer passionate about building modern web applications and practical software solutions.
 
-- 💻 Interested in building web applications.
-- 🌱 Always learning new technologies.
-- 🚀 Focused on improving my development skills.
-- 🤝 Open to collaboration and new opportunities.
+I enjoy developing complete applications, from intuitive user interfaces to backend systems, database architecture and business workflows.
 
----
-
-## 🛠️ Tech Stack
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=html,css,js,python" />
-</p>
+- 💻 Full Stack Web Development
+- 🚀 Building real-world software solutions
+- 🧠 Interested in application architecture and automation
+- 🌱 Constantly learning and exploring new technologies
+- 🤝 Open to collaboration and innovative projects
 
 ---
 
-## 📊 GitHub Statistics
+## ⚡ Technology Arsenal
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=somusundaram-dev&show_icons=true&theme=github_dark&hide_border=true" />
+### Frontend
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,angular,vite" />
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=somusundaram-dev&layout=compact&theme=github_dark&hide_border=true" />
+### Backend
+<img src="https://skillicons.dev/icons?i=python,django,nodejs,express" />
+
+### Database & Tools
+<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,supabase,git,github,vscode" />
 
 </div>
 
 ---
 
-## 🚀 Projects
+## 🚀 Featured Projects
 
-Coming soon! I'm working on building and showcasing my projects here.
+<table>
+<tr>
+<td width="50%">
+
+### 🎓 KFA Music Academy ERP
+
+Complete academy management system.
+
+- Student and staff management
+- Attendance and fee tracking
+- Role-based dashboards
+- Scheduling and notifications
+
+**Stack:** React, Node.js, Express, MySQL
+
+[View Project →](https://github.com/somusundaram-dev/KFA)
+
+</td>
+<td width="50%">
+
+### ⚖️ MCC Legal
+
+MOU lifecycle and document management.
+
+- Document organization
+- Expiry reminders
+- Approval workflows
+- Analytics dashboards
+
+**Stack:** React, Python, Django REST, PostgreSQL
+
+[View Project →](https://github.com/somusundaram-dev/MCC-Legal)
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 📚 Learnova
+
+Academic writing assistant.
+
+- Grammar checking
+- Document management
+- AI rewriting tools
+- Writing assistance
+
+**Stack:** React, Python, Django REST
+
+[View Project →](https://github.com/somusundaram-dev/Learnova)
+
+</td>
+<td width="50%">
+
+### 🌐 Scholara
+
+Full-stack learning platform.
+
+- Modern learning interface
+- Backend REST API
+- Database integration
+
+**Stack:** React, Node.js, Express, MySQL
+
+[View Project →](https://github.com/somusundaram-dev/Scholara)
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 📱 KFA Staff Attendance
+
+Mobile-first offline attendance portal.
+
+- Offline attendance
+- Background synchronization
+- Role-based access
+
+**Stack:** Expo, TypeScript, Supabase, Node.js
+
+[View Project →](https://github.com/somusundaram-dev/KFA-attendance-)
+
+</td>
+<td width="50%">
+
+### ✅ Marek Task Tracker
+
+Full-stack task management application.
+
+- Task creation and updates
+- Priority filtering
+- Task statistics
+
+**Stack:** Angular, TypeScript, Node.js, PostgreSQL
+
+[View Project →](https://github.com/somusundaram-dev/marek-task-tracker.)
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 📫 Connect With Me
-
-- GitHub: [@somusundaram-dev](https://github.com/somusundaram-dev)
-
----
+## 📊 GitHub Analytics
 
 <div align="center">
 
-### Thanks for visiting my profile! ⭐
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=somusundaram-dev&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=somusundaram-dev&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=somusundaram-dev&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🌐 Let's Connect
+
+<div align="center">
+
+<a href="https://github.com/somusundaram-dev">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="mailto:somusuraj72@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://wa.me/7200602961">
+<img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
+</a>
+
+</div>
+
+<div align="center">
+
+### Thanks for visiting my profile!
+
+*Code. Create. Innovate. Repeat.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:312E81,100:09090B&height=100&section=footer" width="100%"/>
 
 </div>
